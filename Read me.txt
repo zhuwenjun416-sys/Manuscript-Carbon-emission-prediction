@@ -1,0 +1,17 @@
+## 1. Overview
+Our framework integrates:
+* **TimeGAN** for spatiotemporal data augmentation.
+* **CRITIC method** for objective, data-driven multidimensional spatial weight matrix construction.
+* **T-GCN** (Temporal Graph Convolutional Network) for the final carbon emission forecasting task.
+* **Optuna** for automated Bayesian hyperparameter optimization.
+
+## 2. Environment Setup
+The core model is implemented using **TensorFlow 1.15**. To avoid version conflicts, we recommend using a `conda` virtual environment:
+
+```bash
+# Create and activate a clean environment
+conda create -n tgcn_env python=3.7
+conda activate tgcn_env
+
+# Install all dependencies via requirements.txt
+pip install -r requirements.txt
